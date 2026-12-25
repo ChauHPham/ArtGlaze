@@ -9,5 +9,5 @@ Pillow>=13.0.0
 matplotlib>=3.11.2
 pandas>=3.1.1
 scipy>=1.18.1
-gunicorn==22.0.0
+gunicorn==27.0.1
 
